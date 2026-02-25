@@ -1,0 +1,38 @@
+{
+  "totalDuration": 61.766,
+  "totalFrames": 1853,
+  "sections": {
+    "intro": {
+      "startTime": 0,
+      "startFrame": 0
+    },
+    "problem": {
+      "startTime": 3.75,
+      "startFrame": 113
+    },
+    "solution": {
+      "startTime": 11.053,
+      "startFrame": 332
+    },
+    "voiceDemo": {
+      "startTime": 21.2,
+      "startFrame": 636
+    },
+    "features": {
+      "startTime": 32.439,
+      "startFrame": 973
+    },
+    "howItWorks": {
+      "startTime": 43.736,
+      "startFrame": 1312
+    },
+    "pricing": {
+      "startTime": 52.409,
+      "startFrame": 1572
+    },
+    "cta": {
+      "startTime": 58.922,
+      "startFrame": 1768
+    }
+  }
+}

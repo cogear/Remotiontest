@@ -1,0 +1,21 @@
+{
+  "videos": [
+    {
+      "id": "custom-1771951321563",
+      "title": "BookedNow with Claude Cowork.",
+      "description": "A brief video showing how to setup Booked now to work with claude code and other AI agents including OpenClaw.",
+      "fps": 30,
+      "durationInFrames": 900,
+      "width": 1920,
+      "height": 1080,
+      "scenes": [],
+      "source": "dynamic",
+      "thumbnailPath": null,
+      "createdAt": "2026-02-24T16:42:01.563Z"
+    }
+  ],
+  "builtinThumbnails": {
+    "BookedNowExplainer": "/assets/thumbnails/BookedNowExplainer.png",
+    "AgentIntegration": null
+  }
+}
